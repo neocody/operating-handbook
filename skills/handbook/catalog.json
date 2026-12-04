@@ -133,10 +133,10 @@
     },
     {
       "id": "business-prompts", "group": "company", "name": "Business prompts", "creator": "Cody McLain",
-      "repo": "neocody/skill-mixtape", "path": "prompts", "licence": "CC BY 4.0",
+      "repo": "neocody/operating-handbook", "path": "prompts", "licence": "CC BY 4.0",
       "what": "Eight skills for the work that fills a founder's week, each with a page showing the answer it really produced on two models and where it falls short.",
       "standouts": ["difficult-email-reply", "pressure-test-a-plan", "meeting-notes-to-action-items", "write-a-procedure"],
-      "install": "/plugin marketplace add neocody/skill-mixtape\n/plugin install business-prompts@skill-mixtape",
+      "install": "/plugin marketplace add neocody/operating-handbook\n/plugin install business-prompts@operating-handbook",
       "beyond_text": "Nothing: each skill is one short text file.",
       "ours": "Ours. Part of this repository."
     }

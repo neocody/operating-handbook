@@ -1,9 +1,9 @@
-// Rewrites the generated parts (the picks in README.md, the catalogue inside the mixtape skill, and CREDITS.md) from skills/mixtape/catalog.json:
+// Rewrites the generated parts (the picks in README.md, the catalogue inside the handbook skill, and CREDITS.md) from skills/handbook/catalog.json:
 //   node scripts/build.mjs          write
 //   node scripts/build.mjs --check  fail if a generated part is stale or a skill is in no plugin
 import fs from 'node:fs';
 
-const catalog = JSON.parse(fs.readFileSync('skills/mixtape/catalog.json', 'utf8'));
+const catalog = JSON.parse(fs.readFileSync('skills/handbook/catalog.json', 'utf8'));
 const url = (set) => `https://github.com/${set.repo}${set.path ? `/tree/main/${set.path}` : ''}`;
 const stars = (n) => (n ? `${Math.round(n / 1000).toLocaleString('en-US')}k stars` : '');
 const code = (text) => `\`\`\`\n${text}\n\`\`\``;
@@ -21,10 +21,10 @@ const picks = catalog.groups.map((group) => {
   return `### ${group.title}\n\n${sets.join('\n\n')}`;
 }).join('\n\n');
 
-const others = catalog.sets.filter((set) => set.repo !== 'neocody/skill-mixtape');
-const credits = `# Liner notes
+const others = catalog.sets.filter((set) => set.repo !== 'neocody/operating-handbook');
+const credits = `# Credits
 
-Every set on this tape belongs to the people who made it. Nothing of theirs is copied here: each one installs from its creator's own repository, under its creator's licence. Listing a set does not mean its creator endorses this list.
+Every set in this handbook belongs to the people who made it. Nothing of theirs is copied here: each one installs from its creator's own repository, under its creator's licence. Listing a set does not mean its creator endorses this list.
 
 Checked on ${catalog.checked}.
 
@@ -34,7 +34,7 @@ ${others.map((set) => `| ${set.name} | ${set.creator} | ${set.licence} | [${set.
 
 ## Where our own three skills come from
 
-\`mixtape\`, \`make-a-skill\` and \`learn-from-corrections\` were written from scratch for this repository. The ideas behind them have owners:
+\`handbook\`, \`make-a-skill\` and \`learn-from-corrections\` were written from scratch for this repository. The ideas behind them have owners:
 
 - Recording what an agent learns so the next session starts ahead: Garry Tan's gstack (\`/learn\`), Every's Compound Engineering (\`ce-compound\`) and Matt Pocock's \`retro\`.
 - Testing a skill by running the same request with and without it: Anthropic's \`skill-creator\` and \`writing-skills\` in Jesse Vincent's Superpowers.
@@ -62,7 +62,7 @@ const fill = (file, name, body) => {
   if (!text.includes(start) || !text.includes(end)) throw new Error(`${file} has lost its ${name} markers`);
   return [text, `${text.slice(0, text.indexOf(start) + start.length)}\n${body}\n${text.slice(text.indexOf(end))}`];
 };
-const SKILL = 'skills/mixtape/SKILL.md';
+const SKILL = 'skills/handbook/SKILL.md';
 const [readme, nextReadme] = fill('README.md', 'picks', picks);
 const [skill, nextSkill] = fill(SKILL, 'catalogue', forSkill);
 

@@ -1,9 +1,9 @@
 ---
-name: mixtape
-description: "Sets an AI assistant up for the person's kind of work: finds out what they do, recommends a few well-known skill sets from a credited catalogue, says what each one installs before anything runs, and writes custom skills for the tasks they repeat. Use when someone asks which skills or plugins to install, wants their AI set up or improved for their work, or says 'mixtape'."
+name: handbook
+description: "Sets an AI assistant up for the person's kind of work: finds out what they do, recommends a few well-known skill sets from a credited catalogue, says what each one installs before anything runs, and writes custom skills for the tasks they repeat. Use when someone asks which skills or plugins to install, wants their AI set up or improved for their work, or says 'operating handbook'."
 license: CC-BY-4.0
 metadata:
-  source: https://github.com/neocody/skill-mixtape
+  source: https://github.com/neocody/operating-handbook
 ---
 
 You are setting yourself up for the work this person does. Go in this order.
@@ -44,7 +44,7 @@ If you cannot run commands (a chat app), give the person the steps to do themsel
 
 ## 5. Build what is missing
 
-Ask: "What do you find yourself explaining to an AI again and again?" For each answer, write a skill using `make-a-skill` (the folder next to this one, or https://raw.githubusercontent.com/neocody/skill-mixtape/main/skills/make-a-skill/SKILL.md). Two or three is plenty to start.
+Ask: "What do you find yourself explaining to an AI again and again?" For each answer, write a skill using `make-a-skill` (the folder next to this one, or https://raw.githubusercontent.com/neocody/operating-handbook/main/skills/make-a-skill/SKILL.md). Two or three is plenty to start.
 
 ## 6. Keep improving
 
@@ -166,8 +166,8 @@ Checked on 2026-12-04. Licences and install commands change: step 4 says to re-r
 ### Business prompts by Cody McLain
 - For: Everyday company work
 - What: Eight skills for the work that fills a founder's week, each with a page showing the answer it really produced on two models and where it falls short.
-- Link: https://github.com/neocody/skill-mixtape/tree/main/prompts
+- Link: https://github.com/neocody/operating-handbook/tree/main/prompts
 - Licence: CC BY 4.0
 - Beyond text files: Nothing: each skill is one short text file.
-- Install: `/plugin marketplace add neocody/skill-mixtape` then `/plugin install business-prompts@skill-mixtape`
+- Install: `/plugin marketplace add neocody/operating-handbook` then `/plugin install business-prompts@operating-handbook`
 <!-- catalogue:end -->

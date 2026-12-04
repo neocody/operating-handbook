@@ -1,6 +1,6 @@
-# Liner notes
+# Credits
 
-Every set on this tape belongs to the people who made it. Nothing of theirs is copied here: each one installs from its creator's own repository, under its creator's licence. Listing a set does not mean its creator endorses this list.
+Every set in this handbook belongs to the people who made it. Nothing of theirs is copied here: each one installs from its creator's own repository, under its creator's licence. Listing a set does not mean its creator endorses this list.
 
 Checked on 2026-12-04.
 
@@ -22,7 +22,7 @@ Checked on 2026-12-04.
 
 ## Where our own three skills come from
 
-`mixtape`, `make-a-skill` and `learn-from-corrections` were written from scratch for this repository. The ideas behind them have owners:
+`handbook`, `make-a-skill` and `learn-from-corrections` were written from scratch for this repository. The ideas behind them have owners:
 
 - Recording what an agent learns so the next session starts ahead: Garry Tan's gstack (`/learn`), Every's Compound Engineering (`ce-compound`) and Matt Pocock's `retro`.
 - Testing a skill by running the same request with and without it: Anthropic's `skill-creator` and `writing-skills` in Jesse Vincent's Superpowers.

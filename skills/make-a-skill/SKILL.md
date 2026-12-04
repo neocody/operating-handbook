@@ -3,7 +3,7 @@ name: make-a-skill
 description: "Turns something the person keeps asking for into a reusable skill: a prompt they paste every week, an instruction they repeat, a procedure they explain. Use when someone asks to make, save or convert a prompt or routine into a skill, or says 'make this a skill'."
 license: CC-BY-4.0
 metadata:
-  source: https://github.com/neocody/skill-mixtape
+  source: https://github.com/neocody/operating-handbook
 ---
 
 A skill is a short file an AI tool loads on its own when the task comes up, so the person stops pasting the same thing.

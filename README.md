@@ -1,15 +1,17 @@
-# Skill Mixtape
+# Operating Handbook
 
-The best AI skill sets from the people who make them, on one tape: credited, linked to the source, and able to set your AI up for the work you do.
+The best AI skill sets from the people who make them, in one handbook: credited, linked to the source, and able to set your AI up for the work you do.
+
+The name comes from flying. Every aircraft has a pilot's operating handbook, the document a pilot reads before flying that type. This is that document for an AI that is about to do your work.
 
 A skill is a short file your AI tool loads on its own when a task comes up. The good ones are not clever prompts. They are a way of working, written down by someone who has done the work: how Theo Browne gets a change merged, how Garry Tan has an idea questioned before any code is written, how Jesse Vincent makes an agent prove a thing works before it says so. This repository picks the sets worth having, says who made each one and what it installs, and gives your AI a way to choose among them for you.
 
-## Play it
+## Start here
 
 Paste this into Claude Code, Codex, or any AI tool that can open a web page:
 
 ```
-Read https://raw.githubusercontent.com/neocody/skill-mixtape/main/skills/mixtape/SKILL.md and follow it to set yourself up for my work. If you cannot open web pages, say so.
+Read https://raw.githubusercontent.com/neocody/operating-handbook/main/skills/handbook/SKILL.md and follow it to set yourself up for my work. If you cannot open web pages, say so.
 ```
 
 It will ask what you do, recommend three sets at most, tell you what each one installs before anything runs, and then write skills of your own for the things you keep explaining.
@@ -19,21 +21,21 @@ It will ask what you do, recommend three sets at most, tell you what each one in
 **Claude Code**
 
 ```
-/plugin marketplace add neocody/skill-mixtape
-/plugin install mixtape@skill-mixtape
+/plugin marketplace add neocody/operating-handbook
+/plugin install handbook@operating-handbook
 ```
 
 **Other tools that read Agent Skills**
 
 ```
-npx skills add neocody/skill-mixtape
+npx skills add neocody/operating-handbook
 ```
 
 That gives you three skills, each one short text file with no scripts:
 
 | Skill | What it does |
 |---|---|
-| [`mixtape`](skills/mixtape/SKILL.md) | Finds out what work you do, recommends sets from the catalogue below, and installs only what you say yes to. |
+| [`handbook`](skills/handbook/SKILL.md) | Finds out what work you do, recommends sets from the catalogue below, and installs only what you say yes to. |
 | [`make-a-skill`](skills/make-a-skill/SKILL.md) | Turns a prompt you keep pasting, or a routine you keep explaining, into a skill. |
 | [`learn-from-corrections`](skills/learn-from-corrections/SKILL.md) | When you correct your AI, proposes a small written change so the mistake is not repeated. |
 
@@ -48,7 +50,7 @@ If a prompt only says "write a good email", it adds nothing. Your AI already tri
 
 And it loads by itself. You stop pasting.
 
-## The tape
+## The sets
 
 Facts below were read from each repository on December 4, 2026. Star counts move; licences and install commands can change, so read a set's own page before you install it.
 
@@ -288,7 +290,7 @@ npx skills add vercel-labs/skills --skill find-skills
 
 ### Everyday company work
 
-#### [Business prompts](https://github.com/neocody/skill-mixtape/tree/main/prompts) by Cody McLain
+#### [Business prompts](https://github.com/neocody/operating-handbook/tree/main/prompts) by Cody McLain
 
 Eight skills for the work that fills a founder's week, each with a page showing the answer it really produced on two models and where it falls short.
 
@@ -301,8 +303,8 @@ Eight skills for the work that fills a founder's week, each with a page showing 
 - **Us:** Ours. Part of this repository.
 
 ```
-/plugin marketplace add neocody/skill-mixtape
-/plugin install business-prompts@skill-mixtape
+/plugin marketplace add neocody/operating-handbook
+/plugin install business-prompts@operating-handbook
 ```
 <!-- picks:end -->
 
@@ -320,7 +322,7 @@ A skill can carry scripts and hooks that run on your machine. The "installs beyo
 
 ## Credit and licence
 
-The sets on this tape belong to their creators and stay in their creators' repositories. Nothing of theirs is copied here. Who made what, and under which licence, is in the [liner notes](CREDITS.md). Listing a set does not mean its creator endorses this list.
+The sets in this handbook belong to their creators and stay in their creators' repositories. Nothing of theirs is copied here. Who made what, and under which licence, is in the [credits](CREDITS.md). Listing a set does not mean its creator endorses this list.
 
 Our own writing here (the three skills, the catalogue and the business prompts) is [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): copy, adapt and reuse it, including commercially, with credit and a link back.
 

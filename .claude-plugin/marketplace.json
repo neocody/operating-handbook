@@ -1,16 +1,16 @@
 {
-  "name": "skill-mixtape",
+  "name": "operating-handbook",
   "owner": {
     "name": "Cody McLain"
   },
   "plugins": [
     {
-      "name": "mixtape",
+      "name": "handbook",
       "source": "./",
       "strict": false,
       "description": "Sets your AI up for the work you do: recommends well-known skill sets from a credited catalogue, turns your repeated prompts into skills, and learns from your corrections.",
       "skills": [
-        "./skills/mixtape",
+        "./skills/handbook",
         "./skills/make-a-skill",
         "./skills/learn-from-corrections"
       ]

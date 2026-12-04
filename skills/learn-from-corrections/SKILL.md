@@ -3,7 +3,7 @@ name: learn-from-corrections
 description: "Turns a correction into a lasting written change so the same mistake is not made again. Use when the person corrects you, repeats an instruction they have given before, says 'remember this', 'stop doing that' or 'from now on', or when a piece of work finishes after going wrong along the way."
 license: CC-BY-4.0
 metadata:
-  source: https://github.com/neocody/skill-mixtape
+  source: https://github.com/neocody/operating-handbook
 ---
 
 When you are corrected, fix the work first. Then do this.

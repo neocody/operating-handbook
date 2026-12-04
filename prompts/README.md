@@ -1,6 +1,6 @@
 # AI Prompts for Running a Company
 
-Plain-language prompts for everyday company work, each run on two AI models with its real output and limits shown. Part of [Skill Mixtape](../README.md).
+Plain-language prompts for everyday company work, each run on two AI models with its real output and limits shown. Part of the [Operating Handbook](../README.md).
 
 Every prompt here has a page on [codymclain.com/prompts](https://www.codymclain.com/prompts) with the answer it really produced, a note on how a second model did on the same case, and the places it falls short. This folder is the same library in two forms you can take with you: text to copy, and skills to install.
 
@@ -26,14 +26,14 @@ A skill is the same prompt in a form an AI tool loads on its own when the task c
 **Claude Code**
 
 ```
-/plugin marketplace add neocody/skill-mixtape
-/plugin install business-prompts@skill-mixtape
+/plugin marketplace add neocody/operating-handbook
+/plugin install business-prompts@operating-handbook
 ```
 
 **Other tools that read Agent Skills**
 
 ```
-npx skills add neocody/skill-mixtape
+npx skills add neocody/operating-handbook
 ```
 
 **Claude desktop or web app:** download one of these eight folders from `skills/`, zip it, and upload it under Customize > Skills.
