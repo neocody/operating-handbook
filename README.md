@@ -2,8 +2,6 @@
 
 The best AI skill sets from the people who make them, in one handbook: credited, linked to the source, and able to set your AI up for the work you do.
 
-The name comes from flying. Every aircraft has a pilot's operating handbook, the document a pilot reads before flying that type. This is that document for an AI that is about to do your work.
-
 A skill is a short file your AI tool loads on its own when a task comes up. The good ones are not clever prompts. They are a way of working, written down by someone who has done the work: how Theo Browne gets a change merged, how Garry Tan has an idea questioned before any code is written, how Jesse Vincent makes an agent prove a thing works before it says so. This repository picks the sets worth having, says who made each one and what it installs, and gives your AI a way to choose among them for you.
 
 ## Start here
