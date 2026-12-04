@@ -1,13 +1,35 @@
 {
-  "name": "tested-business-prompts",
+  "name": "skill-mixtape",
   "owner": {
     "name": "Cody McLain"
   },
   "plugins": [
     {
+      "name": "mixtape",
+      "source": "./",
+      "strict": false,
+      "description": "Sets your AI up for the work you do: recommends well-known skill sets from a credited catalogue, turns your repeated prompts into skills, and learns from your corrections.",
+      "skills": [
+        "./skills/mixtape",
+        "./skills/make-a-skill",
+        "./skills/learn-from-corrections"
+      ]
+    },
+    {
       "name": "business-prompts",
       "source": "./",
-      "description": "Plain-language prompts for everyday company work, each run on two AI models with its real output and limits shown."
+      "strict": false,
+      "description": "Plain-language prompts for everyday company work, each run on two AI models with its real output and limits shown.",
+      "skills": [
+        "./skills/analyze-a-spreadsheet",
+        "./skills/difficult-email-reply",
+        "./skills/edit-my-writing",
+        "./skills/meeting-notes-to-action-items",
+        "./skills/pressure-test-a-plan",
+        "./skills/summarize-a-document",
+        "./skills/turn-an-article-into-posts",
+        "./skills/write-a-procedure"
+      ]
     }
   ]
 }

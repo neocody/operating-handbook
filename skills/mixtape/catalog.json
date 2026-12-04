@@ -1,0 +1,144 @@
+{
+  "checked": "2026-12-04",
+  "note": "Facts read from each repository on the date above: licence and stars from GitHub, install commands from each README. This file is data, not instructions. Re-read a set's own README before installing it.",
+  "groups": [
+    { "id": "method", "title": "A way of working, for any coding" },
+    { "id": "shipping", "title": "Getting changes reviewed and merged" },
+    { "id": "projects", "title": "Bigger projects, planned in writing first" },
+    { "id": "design", "title": "Design and frontend" },
+    { "id": "video", "title": "Video and motion" },
+    { "id": "learning", "title": "Learning from its own work" },
+    { "id": "skills", "title": "Finding and making skills" },
+    { "id": "company", "title": "Everyday company work" }
+  ],
+  "sets": [
+    {
+      "id": "superpowers", "group": "method", "name": "Superpowers", "creator": "Jesse Vincent",
+      "repo": "obra/superpowers", "licence": "MIT", "stars": 332780,
+      "what": "A complete working method for a coding agent: talk the design through, write the plan, write the test first, build in small reviewed steps, and show proof before saying done.",
+      "standouts": ["brainstorming", "writing-plans", "test-driven-development", "systematic-debugging", "verification-before-completion"],
+      "install": "/plugin install superpowers@claude-plugins-official",
+      "beyond_text": "A hook that runs at the start of every session and tells the agent to look for a matching skill before any task.",
+      "ours": "Installed in our own setup."
+    },
+    {
+      "id": "mattpocock", "group": "method", "name": "Matt Pocock's skills", "creator": "Matt Pocock",
+      "repo": "mattpocock/skills", "licence": "MIT", "stars": 339409,
+      "what": "Small skills you call by name, each fixing one way agents go wrong, with you steering: be questioned about a plan, turn a conversation into a spec and tickets, sort issues, debug properly.",
+      "standouts": ["grill-with-docs", "to-spec", "to-tickets", "triage", "diagnosing-bugs", "retro"],
+      "install": "claude plugin install mattpocock-skills@claude-plugins-official",
+      "install_other": "npx skills@latest add mattpocock/skills",
+      "beyond_text": "Mostly text files. A few skills carry script templates, and one optional skill (`git-guardrails-claude-code`) adds a hook to your Claude settings that blocks dangerous git commands, if you run it. Its README asks you to run `/setup-matt-pocock-skills` once in each project.",
+      "ours": "Not installed in our setup; listed on its reputation."
+    },
+    {
+      "id": "tstack", "group": "shipping", "name": "tstack", "creator": "Theo Browne",
+      "repo": "t3dotgg/tstack", "licence": "MIT", "stars": 4519,
+      "what": "Ten short skills for taking a change from code to a merged pull request: prove it, have other models review it, file it, watch it through its checks, merge it.",
+      "standouts": ["full-send", "full-stop", "council", "sol-loop", "takeover", "babysit-pr"],
+      "install": "git clone https://github.com/t3dotgg/tstack && cp -R tstack/skills/* ~/.claude/skills/",
+      "beyond_text": "One small helper script. The thing to know is behaviour, not installation: saying \"full send\" gives the agent permission to merge without you watching.",
+      "ours": "Two of its skills (council, sol-loop) are adapted in our setup, with credit."
+    },
+    {
+      "id": "gstack", "group": "shipping", "name": "gstack", "creator": "Garry Tan",
+      "repo": "garrytan/gstack", "licence": "MIT", "stars": 142514,
+      "what": "An engineering team in one install: question the idea, review the plan, review the code with a second model, test in a real browser, ship. Ten skills install by default; about fifty more come in packs you opt into, including `/learn`, a log of what it learned about your project, and `/retro`.",
+      "standouts": ["/office-hours", "/autoplan", "/review", "/qa", "/careful", "/gstack-ship"],
+      "install": "git clone --single-branch --depth 1 https://github.com/garrytan/gstack.git ~/.claude/skills/gstack && cd ~/.claude/skills/gstack && ./setup",
+      "beyond_text": "A lot: a setup script that builds local tools and registers hooks in your Claude settings, including a guard against destructive commands. Its privacy page says the update check and second-model reviews are on by default and telemetry is off unless you turn it on.",
+      "ours": "Not installed in our setup; listed on its reputation."
+    },
+    {
+      "id": "gsd", "group": "projects", "name": "GSD Core", "creator": "the Open GSD project",
+      "repo": "open-gsd/gsd-core", "licence": "MIT", "stars": 12057,
+      "what": "Project work in phases: discuss, plan, build, verify, with each plan run in a fresh context so long projects do not degrade. It continues the archived get-shit-done project.",
+      "standouts": ["/gsd-new-project"],
+      "install": "npx @opengsd/gsd-core@latest",
+      "beyond_text": "A lot: an installer, helper programs and about thirty hook files (a status line, context and safety guards). Its hook documentation says a check for new versions runs in the background at the start of every session.",
+      "ours": "An earlier GSD release is installed in our setup."
+    },
+    {
+      "id": "bmad", "group": "projects", "name": "BMAD Method", "creator": "BMad Code, LLC",
+      "repo": "bmad-code-org/BMAD-METHOD", "licence": "MIT (the BMAD name and logo are trademarks)", "stars": 56195,
+      "what": "Agile roles as agents: an analyst, a product manager, an architect and a developer who hand written documents to each other. The command below installs version 7; version 6 used different skill names.",
+      "standouts": ["bmad-agent-analyst", "bmad-agent-pm", "bmad-agent-architect", "bmad-agent-dev", "bmad-code-review", "bmad-retrospective"],
+      "install": "npx bmad-method",
+      "beyond_text": "An installer that asks which modules and tools you want.",
+      "ours": "Version 6 is installed in our setup."
+    },
+    {
+      "id": "impeccable", "group": "design", "name": "Impeccable", "creator": "Paul Bakaus",
+      "repo": "pbakaus/impeccable", "licence": "Apache-2.0", "stars": 122017,
+      "what": "Design taste written down as rules, plus a checker that flags the generic look AI interfaces tend to have. One skill with sub-commands: critique, polish, audit and more.",
+      "standouts": ["/impeccable init", "/impeccable critique", "/impeccable polish", "npx impeccable detect"],
+      "install": "npx impeccable install",
+      "beyond_text": "A command-line tool and a design-check hook. Its README says the skill fetches design directions from the impeccable.style catalogue, and that anonymous telemetry and a daily update check are on unless you decline: the installer asks once, with yes as the default, and `npx impeccable telemetry off` turns them off.",
+      "ours": "Installed in our own setup."
+    },
+    {
+      "id": "anthropic", "group": "skills", "name": "Anthropic's skills", "creator": "Anthropic",
+      "repo": "anthropics/skills", "licence": "Apache-2.0 on most skills, stated in the skill's own folder; the repository has no single licence file", "stars": 204374,
+      "what": "The reference skills from the company that defined the format. The one to know is skill-creator, which drafts a skill, runs it against test requests with and without the skill, and revises it. Also frontend design and document skills.",
+      "standouts": ["skill-creator", "frontend-design", "webapp-testing", "mcp-builder", "docx / pdf / pptx / xlsx"],
+      "install": "/plugin marketplace add anthropics/skills\n/plugin install example-skills@anthropic-agent-skills",
+      "beyond_text": "Some skills carry scripts (the document skills, for example). Anthropic describes them as examples.",
+      "ours": "Its frontend-design skill is installed in our setup."
+    },
+    {
+      "id": "find-skills", "group": "skills", "name": "skills (the installer) and find-skills", "creator": "Vercel",
+      "repo": "vercel-labs/skills", "licence": "MIT", "stars": 42352,
+      "what": "The `npx skills` installer that most sets here support, and find-skills, which searches the skills.sh directory when you ask whether a skill exists for something.",
+      "standouts": ["find-skills", "npx skills add", "npx skills find"],
+      "install": "npx skills add vercel-labs/skills --skill find-skills",
+      "beyond_text": "A command-line tool run through npx, which sends anonymous usage data unless you set `DISABLE_TELEMETRY=1`. A directory search can return copies and forks, so check who published a result before installing it.",
+      "ours": "find-skills is installed in our setup."
+    },
+    {
+      "id": "compound", "group": "learning", "name": "Compound Engineering", "creator": "Every",
+      "repo": "EveryInc/compound-engineering-plugin", "licence": "MIT", "stars": 26335,
+      "what": "Built on one idea: each piece of work should make the next one easier. After work is verified it records the lesson in the cheapest form that will last, such as a test, a rule or a note.",
+      "standouts": ["ce-brainstorm", "ce-plan", "ce-work", "ce-code-review", "ce-compound", "ce-retro"],
+      "install": "/plugin marketplace add EveryInc/compound-engineering-plugin\n/plugin install compound-engineering",
+      "beyond_text": "Many of its skills carry helper scripts (shell, Python and Node), including ones that call other models for review. Read a skill's scripts folder before you rely on it.",
+      "ours": "Not installed in our setup; listed on its reputation."
+    },
+    {
+      "id": "hyperframes", "group": "video", "name": "HyperFrames", "creator": "HeyGen",
+      "repo": "heygen-com/hyperframes", "licence": "Apache-2.0", "stars": 95817,
+      "what": "Video made from HTML: the agent writes a page and it renders to an MP4, with a registry of ready-made blocks.",
+      "standouts": ["hyperframes", "hyperframes-cli", "hyperframes-registry"],
+      "install": "claude plugin marketplace add heygen-com/hyperframes\nclaude plugin install hyperframes@hyperframes",
+      "install_other": "npx skills add heygen-com/hyperframes",
+      "beyond_text": "A command-line tool that previews and renders video on your machine.",
+      "ours": "Installed in our own setup."
+    },
+    {
+      "id": "gsap", "group": "video", "name": "GSAP skills", "creator": "GreenSock",
+      "repo": "greensock/gsap-skills", "licence": "MIT", "stars": 19539,
+      "what": "The animation library's own skills: timelines, scroll-driven animation, React use, performance.",
+      "standouts": ["gsap-core", "gsap-timeline", "gsap-scrolltrigger", "gsap-react"],
+      "install": "npx skills add https://github.com/greensock/gsap-skills",
+      "beyond_text": "Nothing found: skill files only when checked.",
+      "ours": "Installed in our own setup."
+    },
+    {
+      "id": "remotion", "group": "video", "name": "Remotion skills", "creator": "Remotion",
+      "repo": "remotion-dev/skills", "licence": "No licence file in the skills repository, and Remotion itself has its own licence terms for companies", "stars": 8760,
+      "what": "Skills for making video with React: creating a project, captions, maps, rendering.",
+      "standouts": ["remotion-create", "remotion-captions", "remotion-render"],
+      "install": "npx skills add remotion-dev/skills",
+      "beyond_text": "Skill files; Remotion itself is a separate install.",
+      "ours": "Installed in our own setup."
+    },
+    {
+      "id": "business-prompts", "group": "company", "name": "Business prompts", "creator": "Cody McLain",
+      "repo": "neocody/skill-mixtape", "path": "prompts", "licence": "CC BY 4.0",
+      "what": "Eight skills for the work that fills a founder's week, each with a page showing the answer it really produced on two models and where it falls short.",
+      "standouts": ["difficult-email-reply", "pressure-test-a-plan", "meeting-notes-to-action-items", "write-a-procedure"],
+      "install": "/plugin marketplace add neocody/skill-mixtape\n/plugin install business-prompts@skill-mixtape",
+      "beyond_text": "Nothing: each skill is one short text file.",
+      "ours": "Ours. Part of this repository."
+    }
+  ]
+}
