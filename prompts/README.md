@@ -40,9 +40,9 @@ npx skills add neocody/skill-mixtape
 
 These skills are plain text with no scripts. Read one before you install it: each is a single short file.
 
-## What “tested” means
+## How these were run
 
-“Tested” here means we gave the prompt and a made-up example to each model named on its page. The page shows the first model’s answer and says how the others compared. We ran the models through their makers’ tools for developers, not the Claude or ChatGPT apps. It is not a controlled study.
+Each prompt was run on a made-up example with every model named on its page. The page shows the first model’s answer and says how the others compared. We ran the models through their makers’ tools for developers, not the Claude or ChatGPT apps. It is not a controlled study.
 
 On December 4, 2026 the skill form of each prompt was loaded in Claude Code with Claude Sonnet 5.5 and given the same made-up case as an ordinary request that did not mention the skill. All eight loaded on their own and answered in the shape the prompt asks for. We did not check every fact in those answers the way we did for the prompt runs.
 
