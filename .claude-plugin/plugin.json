@@ -1,0 +1,6 @@
+{
+  "name": "business-prompts",
+  "description": "Plain-language prompts for everyday company work, each run on two AI models with its real output and limits shown.",
+  "homepage": "https://www.codymclain.com/prompts",
+  "license": "CC-BY-4.0"
+}
