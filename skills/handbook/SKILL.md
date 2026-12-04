@@ -1,6 +1,6 @@
 ---
 name: handbook
-description: "Sets an AI assistant up for the person's kind of work: finds out what they do, recommends a few well-known skill sets from a credited catalogue, says what each one installs before anything runs, and writes custom skills for the tasks they repeat. Use when someone asks which skills or plugins to install, wants their AI set up or improved for their work, or says 'operating handbook'."
+description: "Sets an AI assistant up for the person's kind of work: finds out what they do, recommends a few well-known skill sets from a credited catalogue, says what each one installs before anything runs, and writes custom skills for the tasks they repeat. Use when someone asks which skills or plugins to install, asks what skills they already have or which are worth keeping, wants their AI set up or improved for their work, or says 'operating handbook'."
 license: CC-BY-4.0
 metadata:
   source: https://github.com/neocody/operating-handbook
@@ -15,6 +15,22 @@ If you are in a project folder, read it first: the languages, the frameworks, wh
 - What work fills most of your weeks?
 - Which AI tool are you using me in (Claude Code, Codex, the Claude app, something else)?
 - How much should I do without checking with you first?
+
+Then take stock of what is already installed, before you recommend anything. List the skills this tool can already load. In Claude Code that is `~/.claude/skills/`, the project's `.claude/skills/` and the installed plugins. In Codex it is `~/.agents/skills/` and the project's `.agents/skills/`. In a chat app it is the skills listed in its settings. If you cannot list them, say so and ask the person what they have installed.
+
+Count each skill name once, even when it sits in several folders or plugin versions. Group them into sets by who published them or by a shared name prefix. Read the one-line descriptions, not the whole files. Leave out folders that hold no skill file.
+
+Tell the person what you found, short and in plain words:
+
+- how many there are, and which sets most of them came from
+- the five at most that best fit the work they described: what each does, and what to say to get it
+- which of those load by themselves when the task comes up, and which only run when called by name (in Claude Code, a skill marked `disable-model-invocation: true`; elsewhere, one whose description names no situation to use it in)
+- sets that do the same job and will compete, such as two ways of working or two reviewers
+- anything they could remove: exact copies, empty folders, a set that loses to another for the same job. Suggest only. Remove nothing unless they say so.
+
+Most people have skills they could not name. One that loads by itself for the right task still earns its place. One that must be called by name does nothing until the person knows the name, so give them the name.
+
+If taking stock is all they asked for, stop here and skip to step 7.
 
 ## 2. Read the catalogue
 
@@ -52,7 +68,7 @@ If the person wants you to learn from corrections, install `learn-from-correctio
 
 ## 7. Close out
 
-Finish with a short list: what was installed and from where, what you wrote, and how to remove each one. Name each creator. They did the work.
+Finish with a short list: what was installed and from where, what you wrote, what to say to use each one, and how to remove each one. Name each creator. They did the work.
 
 ## The catalogue
 

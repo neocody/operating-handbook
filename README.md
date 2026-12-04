@@ -12,7 +12,7 @@ Paste this into Claude Code, Codex, or any AI tool that can open a web page:
 Read https://raw.githubusercontent.com/neocody/operating-handbook/main/skills/handbook/SKILL.md and follow it to set yourself up for my work. If you cannot open web pages, say so.
 ```
 
-It will ask what you do, recommend three sets at most, tell you what each one installs before anything runs, and then write skills of your own for the things you keep explaining.
+It will look at the skills you already have, ask what you do, recommend three sets at most, tell you what each one installs before anything runs, and then write skills of your own for the things you keep explaining.
 
 ## Or install it
 
@@ -33,7 +33,7 @@ That gives you three skills, each one short text file with no scripts:
 
 | Skill | What it does |
 |---|---|
-| [`handbook`](skills/handbook/SKILL.md) | Finds out what work you do, recommends sets from the catalogue below, and installs only what you say yes to. |
+| [`handbook`](skills/handbook/SKILL.md) | Takes stock of the skills you already have, finds out what work you do, recommends sets from the catalogue below, and installs only what you say yes to. |
 | [`make-a-skill`](skills/make-a-skill/SKILL.md) | Turns a prompt you keep pasting, or a routine you keep explaining, into a skill. |
 | [`learn-from-corrections`](skills/learn-from-corrections/SKILL.md) | When you correct your AI, proposes a small written change so the mistake is not repeated. |
 
